@@ -6,7 +6,7 @@ Welcome to the LEC wiki!
 	</tr>
 
 	<tr>
-		<td> lwc.protect </td>
+		<td> lec.protect </td>
 		<td>
 			The main permission node that should be given to players. It allows players to:
 			<ul>
@@ -17,41 +17,41 @@ Welcome to the LEC wiki!
 			</ul>
 			This permission node is also effectively the same as the following permission nodes combined:
 			<ul>
-				<li>lwc.create.*</li>
-				<li>lwc.modify</li>
-				<li>lwc.unlock</li>
-				<li>lwc.info</li>
-				<li>lwc.remove</li>
-				<li>lwc.flag.*</li>
+				<li>lec.create.*</li>
+				<li>lec.modify</li>
+				<li>lec.unlock</li>
+				<li>lec.info</li>
+				<li>lec.remove</li>
+				<li>lec.flag.*</li>
 			</ul>
 		</td>
 	</tr>
 	
 	<tr>
-		<td> lwc.deny </td>
+		<td> lec.deny </td>
 		<td>
-			Prevents players with this node from interacting with anything LWC can protect. For example, from opening or destroying protected and unprotected chests, furnaces, etc if protectable.
+			Prevents players with this node from interacting with anything LEC can protect. For example, from opening or destroying protected and unprotected chests, furnaces, etc if protectable.
 		</td>
 	</tr>
 	
 	<tr>
-		<td> lwc.mod </td>
+		<td> lec.mod </td>
 		<td>
-			Allows the player to open any LWC protection, but does not give them destructive powers such as being able to remove a protection or access to <code>/lwc admin</code>
+			Allows the player to open any LEC protection, but does not give them destructive powers such as being able to remove a protection or access to <code>/lec admin</code>
 		</td>
 	</tr>
 	
 	<tr>
-		<td> lwc.admin </td>
+		<td> lec.admin </td>
 		<td>
-			Gives the player <b>absolute</b> access to LWC. It gives them <b>destructive</b> powers along with the ability to view <b>and remove</b> any protection at will. The player can essentially <b>delete every protection</b> if they are not careful with one command. They also have access to any command under <code>/lwc admin</code>
+			Gives the player <b>absolute</b> access to LEC. It gives them <b>destructive</b> powers along with the ability to view <b>and remove</b> any protection at will. The player can essentially <b>delete every protection</b> if they are not careful with one command. They also have access to any command under <code>/lec admin</code>
 		</td>
 	</tr>
 	
 	<tr>
-		<td> lwc.shownotices </td>
+		<td> lec.shownotices </td>
 		<td>
-			Shows protection notices to the player. For example, when they click on a protection they can access, they will see `Notice: This XXXX is protected by YYY`. This is mainly useful for administrative roles so that you know that a chest you opened is protected by LWC and who it is protected by.
+			Shows protection notices to the player. For example, when they click on a protection they can access, they will see `Notice: This XXXX is protected by YYY`. This is mainly useful for administrative roles so that you know that a chest you opened is protected by LEC and who it is protected by.
 		</td>
 	</tr>
 </table>
@@ -65,17 +65,17 @@ Welcome to the LEC wiki!
 	</tr>
 
 	<tr>
-		<td> lwc.admin.remove </td>
+		<td> lec.admin.remove </td>
 		<td>
 			Allows the player to remove any protection using <code>/remove</code> or simply destroying the block normally.
 		</td>
 	</tr>
 	
 	<tr>
-		<td> lwc.admin.<code>command</code> </td>
+		<td> lec.admin.<code>command</code> </td>
 		<td>
-			Aside from <code>lwc.admin.remove</code>, any other lwc.admin permission only gives the command from <code>/lwc admin</code>. <br/>
-			For example, `lwc.admin.cleanup` will give the player access to just <code>/lwc admin cleanup</code>
+			Aside from <code>lec.admin.remove</code>, any other lec.admin permission only gives the command from <code>/lec admin</code>. <br/>
+			For example, `lec.admin.cleanup` will give the player access to just <code>/lec admin cleanup</code>
 		</td>
 	</tr>
 </table>
